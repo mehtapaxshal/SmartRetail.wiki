@@ -17,10 +17,12 @@ OMA LWM2M IoT Protocols followed:
 The OMA lightweight Machine to Machine (LWM2M) is Open Mobile Alliance protocol for Machine to Machine (M2M) or IoT device management. Lightweight M2M enabler defines the application layer communication protocol between a LWM2M Server and a LWM2M Client, which is located in a LWM2M Device. The enabler of OMA Lightweight M2M involves device management and service enablement. It also defines communication protocol on application layer between LWM2M server and LWM2M client. This specification is used in implementing interfaces between server and client. As per LWM2M specification clients have different objects and resources. Resource communication is done by Representational State Transfer (REST) web service.
 Our project “Smart Retail Management” concentrates on Client-Server architecture based on LWM2M protocol. The implementation includes central server and two different clients, one for inventory management and one for self checkout. Sensors are placed on rack for inventory management and on cart for self checkout purpose.
 
-• * Central Server
+• Central Server
 A central server has information of all the clients which are in the retail store. Server manages the record of all the data and it is responsible for storing the data. Server processes the data according to the parameter passed by clients and generates the result. 
-• * Rack Client
+
+• Rack Client
 Barcode reader for price and Load cell for weight are placed on a rack client to measure the appropriate parameters. The rack client registers itself with central server. 
-• 1. Cart Client
+
+• Cart Client
 Barcode reader is placed on each rack client of the store and a screen which will display the items put inside the cart and then directly payment can be done from the cart. 
 
